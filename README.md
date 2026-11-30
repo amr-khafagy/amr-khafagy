@@ -17,9 +17,7 @@ Mobile Application Engineer with **4+ years of experience** building reliable, s
 
 ## Featured Projects
 
-- [E-commerce App](https://github.com/amr-khafagy/e_commerce) — Flutter e-commerce application
 - [Delivery App](https://github.com/amr-khafagy/delivery) — Flutter delivery application
-- [Courses App](https://github.com/amr-khafagy/courses_app) — Flutter education application
 - [2048 Game](https://github.com/amr-khafagy/2048-game) — Flutter implementation of the classic 2048 game
 
 ## Professional Experience Highlights
