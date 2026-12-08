@@ -19,7 +19,7 @@ Mobile Application Engineer with **4+ years of experience** building reliable, s
 
 - [Delivery App](https://github.com/amr-khafagy/delivery) — Flutter delivery application
 - [2048 Game](https://github.com/amr-khafagy/2048-game) — Flutter implementation of the classic 2048 game
-- [Clima](https://github.com/amr-khafagy/clima) — Flutter weather app with current conditions, hourly and 7-day forecasts
+- [Clima](https://github.com/amr-khafagy/clima) — Flutter weather app with current conditions, hourly and 7-day forecasts ([live demo](https://amr-khafagy.github.io/clima/))
 - [Web Security Notes](https://github.com/amr-khafagy/web-security-notes) — PortSwigger lab writeups and web security notes
 
 ## Professional Experience Highlights
